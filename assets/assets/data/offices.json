@@ -1,0 +1,320 @@
+{
+ "offices": [
+  {
+   "name": "الإدارة العامة للجوازات والهجرة والجنسية",
+   "type": "passport",
+   "lat": 30.06671,
+   "lon": 31.28618,
+   "area": "العباسية - القاهرة",
+   "hours": "الأحد–الخميس 8:00–15:00",
+   "src": "OpenStreetMap"
+  },
+  {
+   "name": "قسم جوازات شبرا الخيمة",
+   "type": "passport",
+   "lat": 30.11601,
+   "lon": 31.24916,
+   "area": "شبرا الخيمة - القليوبية",
+   "hours": "",
+   "src": "OpenStreetMap"
+  },
+  {
+   "name": "سجل مدني العباسية",
+   "type": "civil",
+   "lat": 30.07147,
+   "lon": 31.28828,
+   "area": "العباسية - القاهرة",
+   "hours": "8:00–14:30 و 15:30–21:00",
+   "src": "OpenStreetMap"
+  },
+  {
+   "name": "سجل مدني المرج",
+   "type": "civil",
+   "lat": 30.15013,
+   "lon": 31.34121,
+   "area": "المرج - القاهرة",
+   "hours": "8:00–14:00 (الجمعة إجازة)",
+   "src": "OpenStreetMap"
+  },
+  {
+   "name": "سجل مدني عين شمس",
+   "type": "civil",
+   "lat": 30.11351,
+   "lon": 31.33105,
+   "area": "عين شمس - القاهرة",
+   "hours": "السبت–الخميس 8:00–14:00",
+   "src": "OpenStreetMap"
+  },
+  {
+   "name": "مكتب السجل المدني بمدينة العبور",
+   "type": "civil",
+   "lat": 30.23628,
+   "lon": 31.47405,
+   "area": "العبور - القليوبية",
+   "hours": "",
+   "src": "OpenStreetMap"
+  },
+  {
+   "name": "محكمة بركة السبع",
+   "type": "court",
+   "lat": 30.63758,
+   "lon": 31.08513,
+   "area": "بركة السبع - المنوفية",
+   "hours": "",
+   "src": "OpenStreetMap"
+  },
+  {
+   "name": "محكمة الخانكة",
+   "type": "court",
+   "lat": 30.2255,
+   "lon": 31.3619,
+   "area": "الخانكة - القليوبية",
+   "hours": "",
+   "src": "OpenStreetMap"
+  },
+  {
+   "name": "محكمة شبرا الخيمة الابتدائية",
+   "type": "court",
+   "lat": 30.11771,
+   "lon": 31.24391,
+   "area": "شبرا الخيمة - القليوبية",
+   "hours": "",
+   "src": "OpenStreetMap"
+  },
+  {
+   "name": "محكمة شمال القاهرة الابتدائية",
+   "type": "court",
+   "lat": 30.07236,
+   "lon": 31.28789,
+   "area": "العباسية - القاهرة",
+   "hours": "8:30–14:00 (الجمعة إجازة)",
+   "src": "OpenStreetMap"
+  },
+  {
+   "name": "محكمة مصر الجديدة",
+   "type": "court",
+   "lat": 30.10368,
+   "lon": 31.3298,
+   "area": "مصر الجديدة - القاهرة",
+   "hours": "",
+   "src": "OpenStreetMap"
+  },
+  {
+   "name": "محكمة إمبابة",
+   "type": "court",
+   "lat": 30.07496,
+   "lon": 31.22139,
+   "area": "إمبابة - الجيزة",
+   "hours": "",
+   "src": "OpenStreetMap"
+  },
+  {
+   "name": "محكمة الأميرية",
+   "type": "court",
+   "lat": 30.11358,
+   "lon": 31.29203,
+   "area": "الأميرية - القاهرة",
+   "hours": "",
+   "src": "OpenStreetMap"
+  },
+  {
+   "name": "محكمة الزقازيق",
+   "type": "court",
+   "lat": 30.58558,
+   "lon": 31.522,
+   "area": "الزقازيق - الشرقية",
+   "hours": "",
+   "src": "OpenStreetMap"
+  },
+  {
+   "name": "قسم شرطة شبين القناطر",
+   "type": "police",
+   "lat": 30.314,
+   "lon": 31.3144,
+   "area": "شبين القناطر - القليوبية",
+   "hours": "",
+   "src": "OpenStreetMap"
+  },
+  {
+   "name": "قسم شرطة أول مدينة العبور",
+   "type": "police",
+   "lat": 30.2362,
+   "lon": 31.4734,
+   "area": "العبور - القليوبية",
+   "hours": "",
+   "src": "OpenStreetMap"
+  },
+  {
+   "name": "مستشفى جامعة بنها",
+   "type": "hospital",
+   "lat": 30.4698,
+   "lon": 31.1787,
+   "area": "بنها - القليوبية",
+   "hours": "",
+   "src": "OpenStreetMap"
+  },
+  {
+   "name": "مستشفى بنها للصحة النفسية",
+   "type": "hospital",
+   "lat": 30.46538,
+   "lon": 31.18699,
+   "area": "بنها - القليوبية",
+   "hours": "",
+   "src": "OpenStreetMap"
+  },
+  {
+   "name": "مستشفى قليوب الجديدة",
+   "type": "hospital",
+   "lat": 30.17841,
+   "lon": 31.22281,
+   "area": "قليوب - القليوبية",
+   "hours": "",
+   "src": "OpenStreetMap"
+  },
+  {
+   "name": "مستشفى قويسنا المركزي",
+   "type": "hospital",
+   "lat": 30.5523,
+   "lon": 31.1391,
+   "area": "قويسنا - المنوفية",
+   "hours": "",
+   "src": "OpenStreetMap"
+  },
+  {
+   "name": "مستشفى الزقازيق العام",
+   "type": "hospital",
+   "lat": 30.59293,
+   "lon": 31.50936,
+   "area": "الزقازيق - الشرقية",
+   "hours": "24 ساعة",
+   "src": "OpenStreetMap"
+  },
+  {
+   "name": "مستشفى العباسية للصحة النفسية",
+   "type": "hospital",
+   "lat": 30.0681,
+   "lon": 31.29651,
+   "area": "العباسية - القاهرة",
+   "hours": "24 ساعة",
+   "src": "OpenStreetMap"
+  },
+  {
+   "name": "وحدة مرور حدائق القبة",
+   "type": "traffic",
+   "lat": 30.08866,
+   "lon": 31.28967,
+   "area": "حدائق القبة - القاهرة",
+   "hours": "",
+   "src": "OpenStreetMap"
+  },
+  {
+   "name": "وحدة تراخيص مرور العتبة",
+   "type": "traffic",
+   "lat": 30.0532,
+   "lon": 31.24949,
+   "area": "العتبة - القاهرة",
+   "hours": "",
+   "src": "OpenStreetMap"
+  },
+  {
+   "name": "إدارة مرور الدراسة",
+   "type": "traffic",
+   "lat": 30.05286,
+   "lon": 31.27501,
+   "area": "الدراسة - القاهرة",
+   "hours": "",
+   "src": "OpenStreetMap"
+  },
+  {
+   "name": "مرور عبود",
+   "type": "traffic",
+   "lat": 30.10763,
+   "lon": 31.2575,
+   "area": "شبرا - القاهرة",
+   "hours": "",
+   "src": "OpenStreetMap"
+  },
+  {
+   "name": "مجمع الخدمات الحكومية بأوسيم (مرور وسجل مدني وقسم)",
+   "type": "traffic",
+   "lat": 30.12818,
+   "lon": 31.15005,
+   "area": "أوسيم - الجيزة",
+   "hours": "",
+   "src": "OpenStreetMap"
+  },
+  {
+   "name": "مكتب تأمينات المرج",
+   "type": "insurance",
+   "lat": 30.14004,
+   "lon": 31.32945,
+   "area": "المرج - القاهرة",
+   "hours": "الأحد–الخميس 9:00–14:00",
+   "src": "OpenStreetMap"
+  },
+  {
+   "name": "إدارة تموين المرج",
+   "type": "ration",
+   "lat": 30.1426,
+   "lon": 31.33642,
+   "area": "المرج - القاهرة",
+   "hours": "",
+   "src": "OpenStreetMap"
+  },
+  {
+   "name": "إدارة التجنيد والتعبئة - الحلمية",
+   "type": "military",
+   "lat": 30.10714,
+   "lon": 31.32436,
+   "area": "الحلمية - القاهرة",
+   "hours": "",
+   "src": "OpenStreetMap"
+  },
+  {
+   "name": "الشهر العقاري عين شمس",
+   "type": "notary",
+   "lat": 30.13354,
+   "lon": 31.35694,
+   "area": "عين شمس - القاهرة",
+   "hours": "السبت–الخميس 9:00–16:30",
+   "src": "OpenStreetMap"
+  },
+  {
+   "name": "شهر عقاري مصر الجديدة",
+   "type": "notary",
+   "lat": 30.10393,
+   "lon": 31.3301,
+   "area": "مصر الجديدة - القاهرة",
+   "hours": "السبت–الخميس 9:00–21:00",
+   "src": "OpenStreetMap"
+  },
+  {
+   "name": "شهر عقاري المرج المطور",
+   "type": "notary",
+   "lat": 30.14207,
+   "lon": 31.3508,
+   "area": "المرج - القاهرة",
+   "hours": "",
+   "src": "OpenStreetMap"
+  },
+  {
+   "name": "مكتب توثيق الشهر العقاري - الرحاب",
+   "type": "notary",
+   "lat": 30.06548,
+   "lon": 31.48875,
+   "area": "الرحاب - القاهرة",
+   "hours": "السبت–الخميس 9:00–20:30",
+   "src": "OpenStreetMap"
+  },
+  {
+   "name": "مصلحة الأحوال المدنية - الزقازيق",
+   "type": "civil",
+   "lat": 30.5748,
+   "lon": 31.51312,
+   "area": "الزقازيق - الشرقية",
+   "hours": "",
+   "src": "OpenStreetMap"
+  }
+ ],
+ "source": "OpenStreetMap (ODbL)"
+}
