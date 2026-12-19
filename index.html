@@ -1000,7 +1000,6 @@ button{font-family:inherit;font-size:inherit;cursor:pointer;border:0;background:
     state.gov = n;
     try { localStorage.setItem(GOV_KEY, n); } catch (e) { }
   }
-
   /* ---------- home ---------- */
   function verifiedCount() {
     return CATALOG.services.filter(function (s) { return s.verified === 'verified'; }).length;
@@ -1123,7 +1122,6 @@ button{font-family:inherit;font-size:inherit;cursor:pointer;border:0;background:
     });
     bg.addEventListener('click', function (e) { if (e.target === bg) bg.remove(); });
   }
-
   /* ---------- service page ---------- */
   function findService(id) {
     for (var i = 0; i < CATALOG.services.length; i++) if (CATALOG.services[i].id === id) return CATALOG.services[i];
@@ -1213,7 +1211,6 @@ button{font-family:inherit;font-size:inherit;cursor:pointer;border:0;background:
     $('#nearest').addEventListener('click', function () { location.hash = '#/n/' + s.id; });
     window.scrollTo(0, 0);
   }
-
   /* ---------- nearest page ---------- */
   var map = null, userMarker = null, markers = [];
 
@@ -1414,7 +1411,6 @@ button{font-family:inherit;font-size:inherit;cursor:pointer;border:0;background:
       showLocProblem(err, s);
     }, { enableHighAccuracy: true, timeout: 12000, maximumAge: 30000 });
   }
-
   /* ---------- router ---------- */
   function route() {
     var h = (location.hash || '').replace(/^#/, '') || '/';
