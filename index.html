@@ -1374,13 +1374,15 @@ button{font-family:inherit;font-size:inherit;cursor:pointer;border:0;background:
       renderNearest(s);
       setTimeout(function () {
         if (!map || !state.pos) return;
-        var near = OFFICES.filter(function (o) { return o.type === s.office && o.gov === state.gov; })
-          .map(function (o) { return [o.lat, o.lon]; });
-        var pts = [[state.pos.lat, state.pos.lon]].concat(near);
-        try {
-          if (pts.length === 1) map.setView(pts[0], 16);
-          else map.fitBounds(L.latLngBounds(pts).pad(0.25), { maxZoom: 16 });
-        } catch (e) { map.setView([state.pos.lat, state.pos.lon], 16); }
+        map.setView([state.pos.lat, state.pos.lon], 15);
+        var near = OFFICES.filter(function (o) {
+          return o.type === s.office && officeDistance(o, state.pos) != null && officeDistance(o, state.pos) < 6;
+        });
+        near.forEach(function (o) {
+          L.circleMarker([o.lat, o.lon], {
+            radius: 12, color: '#10695f', weight: 2, opacity: .55, fillOpacity: 0
+          }).addTo(map);
+        });
       }, 80);
     }, function (err) {
       btn.classList.remove('busy');
