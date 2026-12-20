@@ -569,7 +569,10 @@
       if (route && (location.hash || '') === '') renderHome();
       toast('ظبطنا محافظتك على ' + r.gov.n + ' من موقعك — تقدر تغيّرها');
     }, function () {
-      if (!state.gov) { saveGov('القليوبية'); renderHome(); }
+      if (!state.gov) {
+        saveGov('القليوبية');
+        if ((location.hash || '') === '') renderHome();   // ما نكسرش صفحة اتفتحت من لينك مباشر
+      }
     }, { enableHighAccuracy: false, timeout: 6000, maximumAge: 600000 });
   }
 
